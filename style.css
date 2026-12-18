@@ -9,7 +9,7 @@ header{
   color:white;
   padding:30px;
 }
-profile-pic{
+.profile-pic{
   witdth:150px;
   height:150px;
   border-radius:50%;
